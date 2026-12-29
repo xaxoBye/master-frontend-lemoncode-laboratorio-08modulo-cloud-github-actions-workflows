@@ -9,3 +9,5 @@ junit.xml
 .awcache
 .env
 server/public
+id_rsa
+id_rsa.pub
